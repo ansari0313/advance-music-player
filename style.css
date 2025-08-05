@@ -1,0 +1,50 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(45deg, #000, #0ff, #00f, #f0f, #0f0);
+  background-size: 500% 500%;
+  animation: gradientMove 15s infinite linear;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.player-container {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px cyan;
+  width: 90%;
+  max-width: 400px;
+}
+
+audio {
+  width: 100%;
+  margin-top: 15px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  cursor: pointer;
+  padding: 5px;
+  border-bottom: 1px solid cyan;
+}
+
+li:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
